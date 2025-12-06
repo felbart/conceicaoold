@@ -1,193 +1,55 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="utf-8">
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Conceição Studio – Sistema Interno</title>
+    <title>Conceição Studio – Login</title>
 
     <!-- Bootstrap 4 -->
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
-
-    <style>
-        body {
-            background-color: #f8f9fa;
-        }
-
-        .sidebar {
-            height: 100vh;
-            background-color: #fff;
-            border-right: 1px solid #ddd;
-        }
-
-        .sidebar .nav-link {
-            color: #333;
-        }
-
-        .sidebar .nav-link.active {
-            background-color: #f1d7e8;
-            font-weight: bold;
-        }
-
-        header {
-            background-color: #8b4c70;
-            color: #fff;
-            padding: 12px 20px;
-        }
-
-        .card small {
-            text-transform: uppercase;
-            font-size: 11px;
-            color: #777;
-        }
-
-        .value {
-            font-size: 22px;
-            font-weight: bold;
-        }
-    </style>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body>
+<body class="login-page">
 
-<header class="d-flex justify-content-between align-items-center">
-    <h5 class="mb-0">Conceição Studio – Sistema Interno</h5>
-    <div>
-        Usuário: <strong>Dona Conceição</strong>
-        <a href="#" class="text-light ml-2 font-weight-bold">Sair</a>
-    </div>
-</header>
+<div class="login-box">
 
-<div class="container-fluid">
-    <div class="row">
+    <img src="images/logo.png" alt="Conceição Studio" class="logo">
 
-        <!-- SIDEBAR -->
-        <nav class="col-md-2 sidebar py-4">
-            <h6 class="text-uppercase pl-3 text-muted">Menu</h6>
-            <ul class="nav flex-column mt-2">
-                <li class="nav-item">
-                    <a class="nav-link active" href="#">🏠 Dashboard</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="clientes.html">👩 Clientes</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="agenda.html">📅 Agenda</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="profissionais.html">💇 Profissionais</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="caixa.html">💸 Atendimentos / Caixa</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="relatorio.html">📊 Relatórios</a>
-                </li>
-            </ul>
-        </nav>
+    <h4 class="text-center mb-4">Acesso ao sistema</h4>
+           
+    <form action="dashboard.html">
+        <div class="form-group">
+            <label for="email">Usuário</label>
+            <input type="text" class="form-control form-control-sm" id="email" placeholder="Digite seu usuário" value="usuario">
+        </div>
 
-        <!-- MAIN CONTENT -->
-        <main class="col-md-10 py-4">
+        <div class="form-group">
+            <label for="senha">Senha</label>
+            <input type="password" class="form-control form-control-sm" id="senha" placeholder="Digite sua senha" value="usuario">
+        </div>
 
-            <h3 class="mb-1">Dashboard</h3>
-            <p class="text-muted">Visão geral do dia no Conceição Studio de Beleza.</p>
+        <button type="submit" class="btn btn-primary btn-block btn-md">Entrar</button>
 
-            <!-- CARDS -->
-            <div class="row">
-                <div class="col-md-4">
-                    <div class="card shadow-sm mb-3">
-                        <div class="card-body">
-                            <small>Agendamentos de hoje</small>
-                            <div class="value">5</div>
-                        </div>
-                    </div>
-                </div>
+    </form>
+    
+    <hr class="my-2">
 
-                <div class="col-md-4">
-                    <div class="card shadow-sm mb-3">
-                        <div class="card-body">
-                            <small>Atendimentos concluídos</small>
-                            <div class="value">2</div>
-                        </div>
-                    </div>
-                </div>
+    <p class="alert alert-secondary text-center text-muted my-4 small">
+    Sistema fictício desenvolvido exclusivamente para fins acadêmicos no Projeto Integrador III.  
+    Para navegar, basta clicar em <strong>Entrar</strong>.
+    </p>
 
-                <div class="col-md-4">
-                    <div class="card shadow-sm mb-3">
-                        <div class="card-body">
-                            <small>Total previsto (hoje)</small>
-                            <div class="value">R$ 280,00</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <hr class="my-2">
 
-            <!-- AGENDA -->
-            <div class="card mb-4 shadow-sm">
-                <div class="card-body">
-                    <h5 class="card-title">Próximos agendamentos</h5>
+     <p class="small-text">
+    © 2019 SOFTHOUSE – Sistemas<br>
+    <span class="text-muted">Projeto Integrador III – PUC Goiás – Sistema Simulado</span>
+    </p>
 
-                    <table class="table table-sm table-bordered">
-                        <thead class="thead-light">
-                            <tr>
-                                <th>Horário</th>
-                                <th>Cliente</th>
-                                <th>Serviço</th>
-                                <th>Profissional</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>09:00</td>
-                                <td>Maria Silva</td>
-                                <td>Corte Feminino</td>
-                                <td>Ana</td>
-                            </tr>
-                            <tr>
-                                <td>10:30</td>
-                                <td>Juliana Costa</td>
-                                <td>Escova</td>
-                                <td>Paula</td>
-                            </tr>
-                            <tr>
-                                <td>14:00</td>
-                                <td>Roberta Souza</td>
-                                <td>Luzes</td>
-                                <td>Ana</td>
-                            </tr>
-                        </tbody>
-                    </table>
-
-                    <a href="#" class="btn btn-primary btn-sm">Ver agenda completa</a>
-                </div>
-            </div>
-
-            <!-- ATALHOS -->
-            <div class="card mb-4 shadow-sm">
-                <div class="card-body">
-                    <h5 class="card-title">Atalhos rápidos</h5>
-
-                    <a href="#" class="btn btn-secondary btn-sm">+ Novo Cliente</a>
-                    <a href="#" class="btn btn-secondary btn-sm">+ Novo Agendamento</a>
-                    <a href="#" class="btn btn-secondary btn-sm">+ Registrar Atendimento</a>
-                </div>
-            </div>
-
-            <!-- ALERTAS -->
-            <div class="card shadow-sm">
-                <div class="card-body">
-                    <h5 class="card-title">Alertas e observações</h5>
-
-                    <ul class="mb-0">
-                        <li>Cliente Maria Silva prefere produtos sem amônia.</li>
-                        <li>Há 2 atendimentos sem pagamento registrado.</li>
-                    </ul>
-                </div>
-            </div>
-
-        </main>
-    </div>
 </div>
 
+    
 
 <!-- Bootstrap 4 JS -->
 <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
