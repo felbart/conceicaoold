@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Conceição Studio – Relatórios</title>
+
+    <!-- Bootstrap 4 -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+
+        .sidebar {
+            height: 100vh;
+            background-color: #fff;
+            border-right: 1px solid #ddd;
+        }
+
+        .sidebar .nav-link {
+            color: #333;
+        }
+
+        .sidebar .nav-link.active {
+            background-color: #f1d7e8;
+            font-weight: bold;
+        }
+
+        header {
+            background-color: #8b4c70;
+            color: #fff;
+            padding: 12px 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="d-flex justify-content-between align-items-center">
+    <h5 class="mb-0">Conceição Studio – Sistema Interno</h5>
+    <div>
+        Usuário: <strong>Dona Conceição</strong>
+        <a href="#" class="text-light ml-2 font-weight-bold">Sair</a>
+    </div>
+</header>
+
+<div class="container-fluid">
+    <div class="row">
+
+        <!-- SIDEBAR -->
+        <nav class="col-md-2 sidebar py-4">
+            <h6 class="text-uppercase pl-3 text-muted">Menu</h6>
+            <ul class="nav flex-column mt-2">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">🏠 Dashboard</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="clientes.html">👩 Clientes</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="agenda.html">📅 Agenda</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="profissionais.html">💇 Profissionais</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="caixa.html">💸 Atendimentos / Caixa</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="relatorio.html">📊 Relatórios</a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- MAIN CONTENT -->
+        <main class="col-md-10 py-4">
+
+            <h3 class="mb-1">Relatórios</h3>
+            <p class="text-muted">Relatórios simples para consulta de atendimentos e caixa.</p>
+
+            <!-- FILTRO -->
+            <div class="card shadow-sm mb-4">
+                <div class="card-body">
+
+                    <h5 class="card-title">Filtro de período</h5>
+
+                    <form class="form-row">
+                        <div class="form-group col-md-4">
+                            <label for="dataInicial">Data inicial</label>
+                            <input type="date" id="dataInicial" class="form-control form-control-sm">
+                        </div>
+
+                        <div class="form-group col-md-4">
+                            <label for="dataFinal">Data final</label>
+                            <input type="date" id="dataFinal" class="form-control form-control-sm">
+                        </div>
+
+                        <div class="form-group col-md-4 d-flex align-items-end">
+                            <button type="submit" class="btn btn-secondary btn-sm btn-block">Gerar relatório</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- RESULTADO DO RELATÓRIO -->
+            <div class="card shadow-sm">
+                <div class="card-body">
+
+                    <h5 class="card-title">Atendimentos no período</h5>
+
+                    <table class="table table-sm table-bordered table-hover">
+                        <thead class="thead-light">
+                            <tr>
+                                <th>Data</th>
+                                <th>Cliente</th>
+                                <th>Serviço</th>
+                                <th>Profissional</th>
+                                <th>Valor</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>18/03/2025</td>
+                                <td>Maria Silva</td>
+                                <td>Corte Feminino</td>
+                                <td>Ana</td>
+                                <td>R$ 60,00</td>
+                            </tr>
+
+                            <tr>
+                                <td>18/03/2025</td>
+                                <td>Juliana Costa</td>
+                                <td>Escova</td>
+                                <td>Paula</td>
+                                <td>R$ 50,00</td>
+                            </tr>
+
+                            <tr>
+                                <td>18/03/2025</td>
+                                <td>Roberta Souza</td>
+                                <td>Luzes</td>
+                                <td>Ana</td>
+                                <td>R$ 170,00</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <div class="text-right">
+                        <strong>Total do período: R$ 280,00</strong>
+                    </div>
+
+                    <hr>
+
+                    <button class="btn btn-primary btn-sm">Baixar PDF</button>
+                    <button class="btn btn-secondary btn-sm">Exportar CSV</button>
+
+                </div>
+            </div>
+
+        </main>
+    </div>
+</div>
+
+<!-- Bootstrap 4 JS -->
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

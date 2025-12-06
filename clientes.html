@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Conceição Studio – Clientes</title>
+
+    <!-- Bootstrap 4 -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+
+        .sidebar {
+            height: 100vh;
+            background-color: #fff;
+            border-right: 1px solid #ddd;
+        }
+
+        .sidebar .nav-link {
+            color: #333;
+        }
+
+        .sidebar .nav-link.active {
+            background-color: #f1d7e8;
+            font-weight: bold;
+        }
+
+        header {
+            background-color: #8b4c70;
+            color: #fff;
+            padding: 12px 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="d-flex justify-content-between align-items-center">
+    <h5 class="mb-0">Conceição Studio – Sistema Interno</h5>
+    <div>
+        Usuário: <strong>Dona Conceição</strong>
+        <a href="#" class="text-light ml-2 font-weight-bold">Sair</a>
+    </div>
+</header>
+
+<div class="container-fluid">
+    <div class="row">
+
+        <!-- SIDEBAR -->
+        <nav class="col-md-2 sidebar py-4">
+            <h6 class="text-uppercase pl-3 text-muted">Menu</h6>
+            <ul class="nav flex-column mt-2">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">🏠 Dashboard</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="clientes.html">👩 Clientes</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="agenda.html">📅 Agenda</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="profissionais.html">💇 Profissionais</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="caixa.html">💸 Atendimentos / Caixa</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="relatorio.html">📊 Relatórios</a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- MAIN CONTENT -->
+        <main class="col-md-10 py-4">
+
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <div>
+                    <h3 class="mb-1">Clientes</h3>
+                    <p class="text-muted mb-0">Cadastro e consulta de clientes do Conceição Studio de Beleza.</p>
+                </div>
+                <a href="#" class="btn btn-primary btn-sm">+ Novo Cliente</a>
+            </div>
+
+            <!-- FILTRO / BUSCA -->
+            <div class="card mb-4 shadow-sm">
+                <div class="card-body">
+                    <form class="form-inline">
+                        <label for="buscaCliente" class="mr-2 mb-2">Buscar cliente:</label>
+                        <input type="text" id="buscaCliente" class="form-control form-control-sm mr-2 mb-2" placeholder="Nome, telefone ou e-mail">
+                        <button type="submit" class="btn btn-secondary btn-sm mb-2">Pesquisar</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- LISTAGEM DE CLIENTES -->
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Lista de clientes</h5>
+
+                    <table class="table table-sm table-bordered table-hover">
+                        <thead class="thead-light">
+                            <tr>
+                                <th>Nome</th>
+                                <th>Telefone</th>
+                                <th>E-mail</th>
+                                <th>Data de cadastro</th>
+                                <th>Observações</th>
+                                <th style="width: 90px;">Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Maria Silva</td>
+                                <td>(62) 99999-1111</td>
+                                <td>maria.silva@example.com</td>
+                                <td>10/02/2025</td>
+                                <td>Prefere produtos sem amônia.</td>
+                                <td>
+                                    <button class="btn btn-sm btn-outline-primary btn-block mb-1">Editar</button>
+                                    <button class="btn btn-sm btn-outline-secondary btn-block">Histórico</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Juliana Costa</td>
+                                <td>(62) 98888-2222</td>
+                                <td>juliana.costa@example.com</td>
+                                <td>18/03/2025</td>
+                                <td>Gosta de cortes curtos.</td>
+                                <td>
+                                    <button class="btn btn-sm btn-outline-primary btn-block mb-1">Editar</button>
+                                    <button class="btn btn-sm btn-outline-secondary btn-block">Histórico</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Roberta Souza</td>
+                                <td>(62) 97777-3333</td>
+                                <td>roberta.souza@example.com</td>
+                                <td>25/03/2025</td>
+                                <td>Agenda sempre aos sábados.</td>
+                                <td>
+                                    <button class="btn btn-sm btn-outline-primary btn-block mb-1">Editar</button>
+                                    <button class="btn btn-sm btn-outline-secondary btn-block">Histórico</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <nav aria-label="Navegação de página de clientes">
+                        <ul class="pagination pagination-sm mb-0">
+                            <li class="page-item disabled"><span class="page-link">Anterior</span></li>
+                            <li class="page-item active"><span class="page-link">1</span></li>
+                            <li class="page-item"><a class="page-link" href="#">2</a></li>
+                            <li class="page-item"><a class="page-link" href="#">3</a></li>
+                            <li class="page-item"><a class="page-link" href="#">Próxima</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+
+        </main>
+    </div>
+</div>
+
+<!-- Bootstrap 4 JS -->
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

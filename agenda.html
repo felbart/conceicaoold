@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Conceição Studio – Agenda</title>
+
+    <!-- Bootstrap 4 -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+
+        .sidebar {
+            height: 100vh;
+            background-color: #fff;
+            border-right: 1px solid #ddd;
+        }
+
+        .sidebar .nav-link {
+            color: #333;
+        }
+
+        .sidebar .nav-link.active {
+            background-color: #f1d7e8;
+            font-weight: bold;
+        }
+
+        header {
+            background-color: #8b4c70;
+            color: #fff;
+            padding: 12px 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="d-flex justify-content-between align-items-center">
+    <h5 class="mb-0">Conceição Studio – Sistema Interno</h5>
+    <div>
+        Usuário: <strong>Dona Conceição</strong>
+        <a href="#" class="text-light ml-2 font-weight-bold">Sair</a>
+    </div>
+</header>
+
+<div class="container-fluid">
+    <div class="row">
+
+        <!-- SIDEBAR -->
+        <nav class="col-md-2 sidebar py-4">
+            <h6 class="text-uppercase pl-3 text-muted">Menu</h6>
+            <ul class="nav flex-column mt-2">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">🏠 Dashboard</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="clientes.html">👩 Clientes</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="agenda.html">📅 Agenda</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="profissionais.html">💇 Profissionais</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="caixa.html">💸 Atendimentos / Caixa</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="relatorio.html">📊 Relatórios</a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- MAIN CONTENT -->
+        <main class="col-md-10 py-4">
+
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <div>
+                    <h3 class="mb-1">Agenda</h3>
+                    <p class="text-muted mb-0">Consulta e organização dos horários de atendimento.</p>
+                </div>
+                <a href="#" class="btn btn-primary btn-sm">+ Novo Agendamento</a>
+            </div>
+
+            <!-- FILTROS DA AGENDA -->
+            <div class="card mb-4 shadow-sm">
+                <div class="card-body">
+                    <form class="form-row">
+                        <div class="form-group col-md-3">
+                            <label for="dataAgenda">Data</label>
+                            <input type="date" id="dataAgenda" class="form-control form-control-sm" value="2025-03-20">
+                        </div>
+
+                        <div class="form-group col-md-3">
+                            <label for="profissionalFiltro">Profissional</label>
+                            <select id="profissionalFiltro" class="form-control form-control-sm">
+                                <option>Todos</option>
+                                <option>Ana</option>
+                                <option>Paula</option>
+                                <option>Convidados</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group col-md-3">
+                            <label for="statusFiltro">Status</label>
+                            <select id="statusFiltro" class="form-control form-control-sm">
+                                <option>Todos</option>
+                                <option>Agendado</option>
+                                <option>Confirmado</option>
+                                <option>Concluído</option>
+                                <option>Cancelado</option>
+                                <option>Não compareceu</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group col-md-3 d-flex align-items-end">
+                            <button type="submit" class="btn btn-secondary btn-sm btn-block">Filtrar</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- TABELA DE AGENDAMENTOS -->
+            <div class="card shadow-sm mb-4">
+                <div class="card-body">
+                    <h5 class="card-title">Agendamentos do dia</h5>
+
+                    <table class="table table-sm table-bordered table-hover">
+                        <thead class="thead-light">
+                            <tr>
+                                <th>Horário</th>
+                                <th>Cliente</th>
+                                <th>Serviço</th>
+                                <th>Profissional</th>
+                                <th>Status</th>
+                                <th>Valor previsto</th>
+                                <th style="width: 100px;">Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>09:00</td>
+                                <td>Maria Silva</td>
+                                <td>Corte Feminino</td>
+                                <td>Ana</td>
+                                <td><span class="badge badge-warning">Agendado</span></td>
+                                <td>R$ 60,00</td>
+                                <td>
+                                    <button class="btn btn-sm btn-outline-primary btn-block mb-1">Detalhes</button>
+                                    <button class="btn btn-sm btn-outline-success btn-block">Concluir</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>10:30</td>
+                                <td>Juliana Costa</td>
+                                <td>Escova</td>
+                                <td>Paula</td>
+                                <td><span class="badge badge-info">Confirmado</span></td>
+                                <td>R$ 50,00</td>
+                                <td>
+                                    <button class="btn btn-sm btn-outline-primary btn-block mb-1">Detalhes</button>
+                                    <button class="btn btn-sm btn-outline-success btn-block">Concluir</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>14:00</td>
+                                <td>Roberta Souza</td>
+                                <td>Luzes</td>
+                                <td>Ana</td>
+                                <td><span class="badge badge-secondary">Concluído</span></td>
+                                <td>R$ 170,00</td>
+                                <td>
+                                    <button class="btn btn-sm btn-outline-primary btn-block mb-1">Detalhes</button>
+                                    <button class="btn btn-sm btn-outline-secondary btn-block">Editar</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <small class="text-muted">* Valores previstos não consideram descontos ou ajustes de caixa.</small>
+                </div>
+            </div>
+
+            <!-- RESUMO DO DIA -->
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Resumo do dia</h5>
+
+                    <div class="row">
+                        <div class="col-md-3">
+                            <p class="mb-1 text-muted">Total de agendamentos</p>
+                            <strong>5</strong>
+                        </div>
+                        <div class="col-md-3">
+                            <p class="mb-1 text-muted">Atendimentos concluídos</p>
+                            <strong>2</strong>
+                        </div>
+                        <div class="col-md-3">
+                            <p class="mb-1 text-muted">Cancelados / falta</p>
+                            <strong>1</strong>
+                        </div>
+                        <div class="col-md-3">
+                            <p class="mb-1 text-muted">Total previsto em serviços</p>
+                            <strong>R$ 280,00</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+</div>
+
+<!-- Bootstrap 4 JS -->
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
